@@ -1,0 +1,51 @@
+{
+  "name": "eetv2",
+  "version": "0.1.0",
+  "description": "Client for the Czech Electronic Registration of Sales 2.0 (EET 2.0, interface v4): signed SOAP messages, response parsing and verification, CA EET certificate renewal.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "docs"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "bun test",
+    "test:live": "EET_LIVE=1 bun test test/live.test.ts",
+    "prepublishOnly": "bun run typecheck && bun test && bun run build"
+  },
+  "keywords": [
+    "eet",
+    "eet2",
+    "evidence trzeb",
+    "pos",
+    "pokladna",
+    "czech",
+    "soap",
+    "ws-security"
+  ],
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.12",
+    "node-forge": "^1.4.5",
+    "xml-crypto": "^6.4.0"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "@types/node": "^26.6.12",
+    "@types/node-forge": "^1.3.14",
+    "typescript": "^7.0.2"
+  }
+}
