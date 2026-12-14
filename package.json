@@ -24,7 +24,8 @@
     "typecheck": "tsc --noEmit",
     "test": "bun test",
     "test:live": "EET_LIVE=1 bun test test/live.test.ts",
-    "prepublishOnly": "bun run typecheck && bun test && bun run build"
+    "prepublishOnly": "bun run typecheck && bun test && bun run build",
+    "prepare": "bun run build"
   },
   "keywords": [
     "eet",
