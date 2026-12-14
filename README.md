@@ -1,5 +1,7 @@
 # eetv2
 
+> **NOTE:** This package was almost entirely built by AI, and the author is not a Czech tax expert. It is provided as-is, without warranty or support. Use at your own risk.
+
 A TypeScript client for **EET 2.0**, the Czech electronic registration of sales
 (*Elektronická evidence tržeb*, Act No. 180/2026 Sb., interface version **4.1**).
 It is written for point-of-sale software and runs on **Node.js ≥ 20** and **Bun**.
